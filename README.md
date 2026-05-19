@@ -2,6 +2,8 @@
 
 ASP.NET Core Web API проект за курсова работа на тема Task Management система.
 
+<img width="1191" height="1010" alt="test" src="https://github.com/user-attachments/assets/37bd8573-e2c0-4ead-b858-44bddf04be87" />
+
 ## Структура
 
 - `TaskManagement.Domain` - domain entities и repository / unit of work интерфейси.
